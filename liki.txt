@@ -1,0 +1,20 @@
+name :ci/cd pipeline
+id:
+push:
+branch:main
+
+jobs:
+runs-on:
+build:ubuntu-latest
+
+name:check code
+uses:actions/checkvita@v3
+
+name:install node.js
+uses:actions/nodev3
+
+name:setup packages
+run:install packages
+
+name:run
+run:app node.js
